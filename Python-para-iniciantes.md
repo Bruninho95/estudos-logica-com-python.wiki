@@ -1,4 +1,6 @@
-# Este tutorial é destinado a iniciantes que estão começando a aprender Python. Vamos abordar os seguintes tópicos:
+# Este tutorial é destinado a iniciantes que estão começando a aprender Python. 
+
+##Vamos abordar os seguintes tópicos:
 
 1. Introdução ao Python
 2. Instalando Python
